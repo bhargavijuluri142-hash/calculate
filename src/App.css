@@ -1,0 +1,85 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body{
+  min-height: 100vh;
+  background: linear-gradient(to bottom right,#1b1446,#12385c);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  gap: 25px;
+  padding: 20px;
+}
+
+h1{
+  color: white;
+  font-size: 42px;
+}
+
+.text{
+  color: #dcdcdc;
+  font-size: 20px;
+}
+
+.randombutton{
+  width: 320px;
+  padding: 18px;
+  border: none;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(to right,#7b2ff7,#f107a3);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.randombutton:hover{
+  transform: scale(1.05);
+}
+
+.numbers{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.numbers p{
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.operations{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.operationbutton{
+  padding: 15px 30px;
+  border: none;
+  border-radius: 18px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  background: linear-gradient(to right,#00c9a7,#00b4d8);
+}
+
+.operationbutton:hover{
+  transform: scale(1.05);
+}
+
+h2{
+  color: #ffe600;
+  font-size: 36px;
+}
